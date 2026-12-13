@@ -28,10 +28,10 @@ To further reduce costs for the SimpliShop platform, we could implement the foll
 
 > [!IMPORTANT]
 > **Azure Pricing Calculator Estimates**:
-> ![Total Monthly Estimate](../screenshot%20of%20deliverables/screenshots/Deliverable%203%20SS/Total_Cost.png)
+> ![Total Monthly Estimate](../deployment/screenshots/Deliverable%203%20-%20Cost%20Estimate%20Report/Total_Cost.png)
 >
 > **App Service Pricing Details**:
-> ![App Service Cost](../screenshot%20of%20deliverables/screenshots/Deliverable%203%20SS/App_Service_Cost.png)
+> ![App Service Cost](../deployment/screenshots/Deliverable%203%20-%20Cost%20Estimate%20Report/App_Service_Cost.png)
 >
 > **Azure SQL Pricing Details**:
-> ![Azure SQL Cost](../screenshot%20of%20deliverables/screenshots/Deliverable%203%20SS/Azure-SQLDB_Cost.png)
+> ![Azure SQL Cost](../deployment/screenshots/Deliverable%203%20-%20Cost%20Estimate%20Report/Azure-SQLDB_Cost.png)
